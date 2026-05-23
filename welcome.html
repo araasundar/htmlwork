@@ -16,6 +16,20 @@
     <h1>Hello World</h1>
     <p>This is a simple blue-themed welcome page created for your project.</p>
     <p><a class="btn" href="#" onclick="alert('Hello World!')">Say Hello</a></p>
+
+    <form id="msgForm" onsubmit="handleSubmit(event)" style="margin-top:1rem;">
+      <input id="message" type="text" placeholder="Type something" aria-label="message" required
+             style="padding:0.5rem; border-radius:4px; border:0; max-width:320px;">
+      <button type="submit" class="btn">Submit</button>
+    </form>
   </header>
+
+  <script>
+    function handleSubmit(e) {
+      e.preventDefault();
+      var v = document.getElementById('message').value;
+      alert(v);
+    }
+  </script>
 </body>
 </html>
